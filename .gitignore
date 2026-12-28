@@ -1,0 +1,7 @@
+# Raw course data (about 35 MB) stays out of git
+data/
+.databricks/
+.ipynb_checkpoints/
+__pycache__/
+.env
+.databrickscfg
